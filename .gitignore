@@ -38,3 +38,6 @@ test_tipc/web/node_modules/
 
 .venv/
 .worktrees/
+venv_paddle/
+paddle_env/
+uploads/
