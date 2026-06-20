@@ -1,0 +1,7 @@
+flask
+paddlepaddle>=2.6.0
+paddleocr>=2.7.0
+opencv-python
+pillow
+numpy
+requests
